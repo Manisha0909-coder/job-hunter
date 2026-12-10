@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# personal data — never commit your resume, tracker, or generated application packs
+resume_master.json
+applications.xlsx
+generated/
+resume/
+jobs_*.csv
+job-hunt/
+
+# Streamlit secrets — set these in the Streamlit Cloud dashboard instead
+.streamlit/secrets.toml
